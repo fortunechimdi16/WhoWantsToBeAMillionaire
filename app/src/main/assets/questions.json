@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Paris", "Rome", "Berlin", "Madrid"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "options": ["Isaac Newton", "Nikola Tesla", "Albert Einstein", "Galileo Galilei"],
+    "answer": "Albert Einstein"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What is the largest mammal in the world?",
+    "options": ["Elephant", "Giraffe", "Blue Whale", "Grizzly Bear"],
+    "answer": "Blue Whale"
+  },
+  {
+    "question": "How many continents are there on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7"
+  },
+  {
+    "question": "What gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "Which ocean is the largest?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "answer": "Pacific"
+  },
+  {
+    "question": "What is the hardest natural substance?",
+    "options": ["Gold", "Iron", "Diamond", "Platinum"],
+    "answer": "Diamond"
+  },
+  {
+    "question": "Which language is the most spoken worldwide?",
+    "options": ["English", "Mandarin", "Spanish", "Hindi"],
+    "answer": "Mandarin"
+  },
+  {
+    "question": "What is H2O commonly known as?",
+    "options": ["Oxygen", "Hydrogen", "Water", "Salt"],
+    "answer": "Water"
+  },
+  {
+    "question": "Which country is known for inventing pizza?",
+    "options": ["France", "Italy", "USA", "Mexico"],
+    "answer": "Italy"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Michelangelo", "Leonardo da Vinci", "Picasso", "Van Gogh"],
+    "answer": "Leonardo da Vinci"
+  }
+]
